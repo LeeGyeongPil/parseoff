@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-07
+
+### Security
+- Development lock file now pins `filelock` 4.3.3 (GHSA-69rv-9gxw-r2jh, GHSA-gvhc-qmqx-22pq, GHSA-jcf5-mpj4-xfg8; patched in 4.3.0) and a constraint keeps it at 4.3.0 or newer. The lock no longer targets Pyodide/emscripten, which `torch` has no wheels for. Package metadata and runtime behaviour are unchanged.
+
 ## [0.2.1] - 2026-11-13
 
 ### Security

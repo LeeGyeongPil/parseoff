@@ -23,7 +23,7 @@ cd parseoff
 uv run parseoff --version
 ```
 ```text
-parseoff 0.2.1
+parseoff 0.2.2
 ```
 
 - 위 방법(clone 후 `uv run`)이 확인된 설치 방법입니다. 처음 `uv run` 을 하면 의존 패키지를 내려받습니다.

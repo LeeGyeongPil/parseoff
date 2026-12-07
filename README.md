@@ -23,7 +23,7 @@ cd parseoff
 uv run parseoff --version
 ```
 ```text
-parseoff 0.2.1
+parseoff 0.2.2
 ```
 
 - The method above (clone, then `uv run`) is the confirmed way to install. The first `uv run` downloads the dependency packages.
